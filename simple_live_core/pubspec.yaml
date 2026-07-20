@@ -20,6 +20,7 @@ dependencies:
   dart_quickjs:
     git:
       url: https://github.com/xiaoyaocz/dart_quickjs
+    timeout 120
 
 dev_dependencies: 
   lints: ^2.0.0
