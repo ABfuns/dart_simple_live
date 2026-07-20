@@ -56,7 +56,7 @@ jobs:
       - name: Restore packages
         run: |
           cd simple_live_app
-          flutter pub get
+          for i in 1 2 3; do flutter pub get && break || sleep 10; done
 
       # 安装appdmg npm install -g appdmg
       - name: Install appdmg
